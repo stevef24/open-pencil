@@ -20,7 +20,9 @@ Anyone with the link can join, also people it's passed on to, so share it only w
 
 ## Join a Shared File
 
-Open the link. Or paste the link, or just the room's ID, into **Join** in the Share panel, or into **Join room…** on Home. The file opens in a new tab, so the files you already have open don't change. In the browser on a computer, **Open in desktop app** opens it in the app.
+Open the link. Or paste the link, or just the room's ID, into **Join** in the Share panel, or into **Join room…** on Home. The file opens in a new tab, so the files you already have open don't change.
+
+On a computer, select **Open in desktop app** on the waiting screen. If the file is already open in your browser, open **Share** and select **Open in desktop app** there.
 
 You join under a made-up name, such as *Teal Fox*. Change it in the Share panel or in Settings, and it's used in every room.
 
